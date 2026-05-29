@@ -1,0 +1,80 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f7f9fc;
+  margin: 0;
+  padding: 20px;
+  color: #333;
+}
+
+
+h1 {
+  text-align: center;
+  font-size: 24px;
+  color: #1e293b;
+  margin-bottom: 10px;
+}
+
+h2 {
+  text-align: center;
+  font-size: 16px;
+  color: #64748b;
+  margin-bottom: 30px;
+}
+
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card p {
+  padding: 12px;
+  font-size: 14px;
+  color: #334155;
+  text-align: center;
+}
+
+/* --- Responsif Tambahan --- */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 20px;
+  }
+  .card img {
+    height: 150px;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 10px;
+  }
+  .gallery {
+    gap: 15px;
+  }
+  .card img {
+    height: 130px;
+  }
+}
